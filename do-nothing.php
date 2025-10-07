@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:         Do Nothing - Test Plugin
+ * Plugin Name:         Do Nothing
  * Plugin URI:          https://pluginrx.com/plugin/do-nothing/
  * Description:         A WordPress plugin that does absolutely nothing. Just here for testing activation and deactivation.
  * Version:             1.0.1
