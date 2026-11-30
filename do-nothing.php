@@ -4,9 +4,8 @@
  * Plugin URI:          https://pluginrx.com/plugin/do-nothing/
  * Description:         A WordPress plugin that does absolutely nothing. Just here for testing activation and deactivation.
  * Version:             1.0.1
- * Requires at least:   5.9
- * Tested up to:        6.8
- * Requires PHP:        7.4
+ * Requires at least:   6.0
+ * Requires PHP:        8.0
  * Author:              PluginRx
  * Author URI:          https://pluginrx.com/
  * Text Domain:         do-nothing
